@@ -13,6 +13,7 @@ Leetcode solutions with thinking approach and idea.
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Sk-Tayus/leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Sk-Tayus/leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Sk-Tayus/leetcode/tree/master/0035-search-insert-position) |
+| [0051-n-queens](https://github.com/Sk-Tayus/leetcode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/Sk-Tayus/leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Sk-Tayus/leetcode/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Sk-Tayus/leetcode/tree/master/0075-sort-colors) |
@@ -369,6 +370,7 @@ Leetcode solutions with thinking approach and idea.
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/Sk-Tayus/leetcode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/Sk-Tayus/leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Sk-Tayus/leetcode/tree/master/0078-subsets) |
 ## Monotonic Stack
@@ -387,4 +389,8 @@ Leetcode solutions with thinking approach and idea.
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Sk-Tayus/leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/Sk-Tayus/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
