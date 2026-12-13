@@ -84,6 +84,7 @@ Leetcode solutions with thinking approach and idea.
 | [0268-missing-number](https://github.com/Sk-Tayus/leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Sk-Tayus/leetcode/tree/master/0523-continuous-subarray-sum) |
+| [1137-n-th-tribonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sk-Tayus/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
 |  |
@@ -240,6 +241,7 @@ Leetcode solutions with thinking approach and idea.
 | [0300-longest-increasing-subsequence](https://github.com/Sk-Tayus/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sk-Tayus/leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [1137-n-th-tribonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## Binary Search
 |  |
 | ------- |
@@ -303,6 +305,7 @@ Leetcode solutions with thinking approach and idea.
 | ------- |
 | [0139-word-break](https://github.com/Sk-Tayus/leetcode/tree/master/0139-word-break) |
 | [0509-fibonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/1137-n-th-tribonacci-number) |
 ## String Matching
 |  |
 | ------- |
