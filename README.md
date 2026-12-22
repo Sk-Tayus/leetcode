@@ -24,6 +24,7 @@ Leetcode solutions with thinking approach and idea.
 | [0139-word-break](https://github.com/Sk-Tayus/leetcode/tree/master/0139-word-break) |
 | [0169-majority-element](https://github.com/Sk-Tayus/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sk-Tayus/leetcode/tree/master/0189-rotate-array) |
+| [0198-house-robber](https://github.com/Sk-Tayus/leetcode/tree/master/0198-house-robber) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sk-Tayus/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Sk-Tayus/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Sk-Tayus/leetcode/tree/master/0239-sliding-window-maximum) |
@@ -240,6 +241,7 @@ Leetcode solutions with thinking approach and idea.
 | [0070-climbing-stairs](https://github.com/Sk-Tayus/leetcode/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/Sk-Tayus/leetcode/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/Sk-Tayus/leetcode/tree/master/0139-word-break) |
+| [0198-house-robber](https://github.com/Sk-Tayus/leetcode/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Sk-Tayus/leetcode/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/Sk-Tayus/leetcode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Sk-Tayus/leetcode/tree/master/0746-min-cost-climbing-stairs) |
