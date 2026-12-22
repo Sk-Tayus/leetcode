@@ -25,6 +25,7 @@ Leetcode solutions with thinking approach and idea.
 | [0169-majority-element](https://github.com/Sk-Tayus/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Sk-Tayus/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Sk-Tayus/leetcode/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/Sk-Tayus/leetcode/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/Sk-Tayus/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/Sk-Tayus/leetcode/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/Sk-Tayus/leetcode/tree/master/0239-sliding-window-maximum) |
@@ -226,6 +227,7 @@ Leetcode solutions with thinking approach and idea.
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/Sk-Tayus/leetcode/tree/master/0200-number-of-islands) |
 | [1672-richest-customer-wealth](https://github.com/Sk-Tayus/leetcode/tree/master/1672-richest-customer-wealth) |
 ## Divide and Conquer
 |  |
@@ -335,10 +337,12 @@ Leetcode solutions with thinking approach and idea.
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sk-Tayus/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Sk-Tayus/leetcode/tree/master/0200-number-of-islands) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Sk-Tayus/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0200-number-of-islands](https://github.com/Sk-Tayus/leetcode/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -403,4 +407,8 @@ Leetcode solutions with thinking approach and idea.
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/Sk-Tayus/leetcode/tree/master/0051-n-queens) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/Sk-Tayus/leetcode/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
